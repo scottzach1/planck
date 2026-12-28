@@ -1,0 +1,41 @@
+name: checks
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  drawings:
+    name: Drawings match the keymap
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 tools/draw.py --check
+
+  firmware:
+    name: Firmware (${{ matrix.keyboard }})
+    runs-on: ubuntu-latest
+    container: ghcr.io/qmk/qmk_cli@sha256:b7d7fa8fb4432b569931de5ad59098cb788f440ed61a62c5126746b71aee0f4a
+    strategy:
+      fail-fast: false
+      matrix:
+        keyboard: [planck/rev6, planck/rev6_drop]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: qmk/qmk_firmware
+          ref: 6edd6171afbf32db7149817868f47aadf6259ebe # 2026-12-25
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: keyboards/planck/keymaps/scottzach1
+          persist-credentials: false
+      - run: make ${{ matrix.keyboard }}:scottzach1 SKIP_GIT=yes
