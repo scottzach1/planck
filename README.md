@@ -85,3 +85,7 @@ both kinds of rev6.
 Click a photo for the full size.
 
 My older 60% board has its own repository: [DZ60](https://github.com/scottzach1/DZ60).
+
+## Author
+
+[Zac Scott](https://github.com/scottzach1) · [zaci.dev](https://zaci.dev)
