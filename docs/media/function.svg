@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 305" role="img" aria-label="The function layer">
+<title>The function layer</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;fill:#3b3550;text-anchor:middle}</style>
+<rect x="4" y="11" width="802" height="290" rx="16" fill="#7f6aa6"/><rect x="4" y="4" width="802" height="290" rx="16" fill="#a991cf"/><rect x="16" y="16" width="778" height="266" rx="8" fill="#2b2638"/>
+<g><rect x="24" y="24" width="58" height="58" rx="8" fill="#d97f97"/><g><rect x="28" y="26" width="50" height="46" rx="7" fill="#f3a0b5"/><text x="53.0" y="53.7" font-size="14">esc</text></g></g>
+<g opacity=".5"><rect x="88" y="24" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="92" y="26" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g><rect x="152" y="24" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="156" y="26" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="181.0" y="53.7" font-size="14">prev</text></g></g>
+<g><rect x="216" y="24" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="220" y="26" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="245.0" y="53.7" font-size="14">play</text></g></g>
+<g><rect x="280" y="24" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="284" y="26" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="309.0" y="53.7" font-size="14">next</text></g></g>
+<g opacity=".5"><rect x="344" y="24" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="348" y="26" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g opacity=".5"><rect x="408" y="24" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="412" y="26" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g><rect x="472" y="24" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="476" y="26" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="501.0" y="53.7" font-size="14">F7</text></g></g>
+<g><rect x="536" y="24" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="540" y="26" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="565.0" y="53.7" font-size="14">F8</text></g></g>
+<g><rect x="600" y="24" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="604" y="26" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="629.0" y="53.7" font-size="14">F9</text></g></g>
+<g><rect x="664" y="24" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="668" y="26" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="693.0" y="53.7" font-size="14">F10</text></g></g>
+<g opacity=".5"><rect x="728" y="24" width="58" height="58" rx="8" fill="#d3c052"/><g><rect x="732" y="26" width="50" height="46" rx="7" fill="#f3e27a"/></g></g>
+<g opacity=".5"><rect x="24" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="28" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="53.0" y="117.7" font-size="14">func</text></g></g>
+<g opacity=".5"><rect x="88" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="92" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g><rect x="152" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="156" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="181.0" y="117.7" font-size="14">vol -</text></g></g>
+<g><rect x="216" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="220" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="245.0" y="117.7" font-size="14">vol +</text></g></g>
+<g><rect x="280" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="284" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="309.0" y="117.7" font-size="14">mute</text></g></g>
+<g opacity=".5"><rect x="344" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="348" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g opacity=".5"><rect x="408" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="412" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g><rect x="472" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="476" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="501.0" y="117.7" font-size="14">F4</text></g></g>
+<g><rect x="536" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="540" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="565.0" y="117.7" font-size="14">F5</text></g></g>
+<g><rect x="600" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="604" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="629.0" y="117.7" font-size="14">F6</text></g></g>
+<g><rect x="664" y="88" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="668" y="90" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="693.0" y="117.7" font-size="14">F11</text></g></g>
+<g opacity=".5"><rect x="728" y="88" width="58" height="58" rx="8" fill="#83c48d"/><g><rect x="732" y="90" width="50" height="46" rx="7" fill="#a8e3b0"/><text x="757.0" y="117.7" font-size="14">enter</text></g></g>
+<g opacity=".5"><rect x="24" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="28" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="53.0" y="181.7" font-size="14">shift</text></g></g>
+<g opacity=".5"><rect x="88" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="92" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g opacity=".5"><rect x="152" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="156" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g opacity=".5"><rect x="216" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="220" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g opacity=".5"><rect x="280" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="284" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g opacity=".5"><rect x="344" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="348" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g opacity=".5"><rect x="408" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="412" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/></g></g>
+<g><rect x="472" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="476" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="501.0" y="181.7" font-size="14">F1</text></g></g>
+<g><rect x="536" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="540" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="565.0" y="181.7" font-size="14">F2</text></g></g>
+<g><rect x="600" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="604" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="629.0" y="181.7" font-size="14">F3</text></g></g>
+<g><rect x="664" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="668" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="693.0" y="181.7" font-size="14">F12</text></g></g>
+<g opacity=".5"><rect x="728" y="152" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="732" y="154" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="757.0" y="184.3" font-size="22">\</text></g></g>
+<g opacity=".5"><rect x="24" y="216" width="58" height="58" rx="8" fill="#9c7cc7"/><g><rect x="28" y="218" width="50" height="46" rx="7" fill="#bfa0e6"/><text x="53.0" y="245.7" font-size="14">ctrl</text></g></g>
+<g opacity=".5"><rect x="88" y="216" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="92" y="218" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="117.0" y="245.7" font-size="14">gui</text></g></g>
+<g opacity=".5"><rect x="152" y="216" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="156" y="218" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="181.0" y="245.7" font-size="14">alt</text></g></g>
+<g opacity=".5"><rect x="216" y="216" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="220" y="218" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="245.0" y="245.7" font-size="14">shift</text></g></g>
+<g opacity=".5"><rect x="280" y="216" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="284" y="218" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="309.0" y="245.7" font-size="14">space</text></g></g>
+<g><rect x="344" y="216" width="58" height="58" rx="8" fill="#9c7cc7"/><g><rect x="348" y="218" width="50" height="46" rx="7" fill="#bfa0e6"/><text x="373.0" y="245.7" font-size="14">debug</text></g></g>
+<g><rect x="408" y="216" width="58" height="58" rx="8" fill="#74b3d2"/><g><rect x="412" y="218" width="50" height="46" rx="7" fill="#9ad4f0"/><text x="437.0" y="245.7" font-size="14">debug</text></g></g>
+<g opacity=".5"><rect x="472" y="216" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="476" y="218" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="501.0" y="245.7" font-size="14">bksp</text></g></g>
+<g opacity=".5"><rect x="536" y="216" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="540" y="218" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="565.0" y="245.7" font-size="14">shift</text></g></g>
+<g opacity=".5"><rect x="600" y="216" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="604" y="218" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="629.0" y="248.3" font-size="22">-</text></g></g>
+<g opacity=".5"><rect x="664" y="216" width="58" height="58" rx="8" fill="#d9d3e0"/><g><rect x="668" y="218" width="50" height="46" rx="7" fill="#fbf9f6"/><text x="693.0" y="248.3" font-size="22">=</text></g></g>
+<g opacity=".5"><rect x="728" y="216" width="58" height="58" rx="8" fill="#9c7cc7"/><g><rect x="732" y="218" width="50" height="46" rx="7" fill="#bfa0e6"/><text x="757.0" y="245.7" font-size="14">ctrl</text></g></g>
+</svg>
